@@ -49,7 +49,7 @@ Item.find({}, function(err, foundItems){
       if(err){
         console.log(err)
       }else{
-        console.log("Added default items to DB")
+        console.log("Added default items to DataBase")
       }
     });
     res.redirect("/");
