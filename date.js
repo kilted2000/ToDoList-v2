@@ -22,6 +22,6 @@ exports.getDay = function () {
     weekday: "long"
   };
 
-  return today.toLocaleDateString("en-US", options);
+  return today.toLocaleDateString("en-UK", options);
 
 };
